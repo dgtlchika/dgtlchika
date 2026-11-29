@@ -30,6 +30,11 @@ Practical guides and cheat sheets, written from real troubleshooting cases — n
 ## Selected projects
 
 - **[rootdiag](https://github.com/dgtlchika/rootdiag)** — ⭐ Flagship. A read-only diagnostics tool for rooted Android (shell + APK): 7 check categories, no permissions, fully offline, no detection evasion. Built for the signature topic here — rooted devices × banking apps & Wallet.
+- **[trace-leftover](https://github.com/dgtlchika/trace-leftover)** — Second pillar. A read-only scanner that finds API keys and tokens left behind in plaintext by AI coding agents (Codex / Claude Code session files and SQLite stores). Stdlib-only Python, no network, masked output.
+- **[netdiag](https://github.com/dgtlchika/netdiag)** — Diagnostics series. Staged network checks (link/IP → gateway → DNS → HTTPS) with plain-language findings; unmeasurable stages are reported as unconfirmed, never guessed.
+- **[battdiag](https://github.com/dgtlchika/battdiag)** — Diagnostics series. Android battery diagnostics from `adb shell dumpsys battery`: level, health, temperature and voltage, with safety-first findings.
+- **[storagediag](https://github.com/dgtlchika/storagediag)** — Diagnostics series. A read-only storage survey: the largest directories/files and known cache locations. It never deletes anything.
+- 🧰 **Diagnostics series official site: [tools.dgtl-base.com](https://tools.dgtl-base.com)** — all five diag tools (rootdiag, trace-leftover, netdiag, battdiag, storagediag) on one page.
 - **[dgtlchika.github.io](https://github.com/dgtlchika/dgtlchika.github.io)** — The Digital Basement homepage: a hand-built index of the guides, cheat sheets and experiments published here.
 - **[daily-briefing](https://github.com/dgtlchika/daily-briefing)** — A Japanese tech briefing generated every morning from ITmedia, GIGAZINE and certification news, deduplicated and published automatically.
 - **[hatena-atompub-cli](https://github.com/dgtlchika/hatena-atompub-cli)** — A command-line tool for posting to Hatena Blog through the AtomPub API, including image uploads via Fotolife.
