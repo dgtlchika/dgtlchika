@@ -13,6 +13,10 @@ Practical guides and cheat sheets, written from real troubleshooting cases — n
 [![BOOTH](https://img.shields.io/badge/BOOTH-digital--basement-FC4D50?style=flat-square)](https://digital-basement.booth.pm/)
 [![X](https://img.shields.io/badge/X-@dgtl__chika-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/dgtl_chika)
 [![Website](https://img.shields.io/badge/Website-dgtlchika.github.io-D4A017?style=flat-square&logo=githubpages&logoColor=white)](https://dgtlchika.github.io/)
+[![YouTube](https://img.shields.io/badge/YouTube-@dgtl__chika-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://youtube.com/@dgtl_chika)
+[![Bluesky](https://img.shields.io/badge/Bluesky-@dgtl--chika-0285FF?style=flat-square&logo=bluesky&logoColor=white)](https://bsky.app/profile/dgtl-chika.bsky.social)
+[![Threads](https://img.shields.io/badge/Threads-@dgtlchika-000000?style=flat-square&logo=threads&logoColor=white)](https://www.threads.net/@dgtlchika)
+[![Instagram](https://img.shields.io/badge/Instagram-@dgtlchika-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/dgtlchika)
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&pause=1200&color=8A6D00&center=false&lines=Guides+from+real+troubleshooting+cases;IT+cert+cheat+sheets+on+BOOTH+%26+note;Build-in-public+experiments+with+AI+agents" alt="Typing SVG" />
 
