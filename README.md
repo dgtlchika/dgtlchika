@@ -64,6 +64,15 @@ My house style: take a project's headline claim, measure it myself, and judge it
 - 💻 **229** contributions in the last year on GitHub — **177** commits across 16 repositories
 - 🐦 Daily troubleshooting replies on X
 
+## GitHub stats & trophies
+
+[![trophy](https://github-profile-trophy.vercel.app/?username=dgtlchika&theme=juicyfresh)](https://github.com/ryo-ma/github-profile-trophy)
+
+<p>
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=dgtlchika&show_icons=true" alt="GitHub stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dgtlchika&layout=compact" alt="Top languages" />
+</p>
+
 ## Currently experimenting
 
 - A small VPS (Ubuntu + Docker) as a workspace my AI partner can SSH into directly
