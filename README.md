@@ -64,9 +64,11 @@ My house style: take a project's headline claim, measure it myself, and judge it
 - 💻 **229** contributions in the last year on GitHub — **177** commits across 16 repositories
 - 🐦 Daily troubleshooting replies on X
 
-## GitHub stats & trophies
+## GitHub stats & streak
 
-[![trophy](https://github-profile-trophy.vercel.app/?username=dgtlchika&theme=juicyfresh)](https://github.com/ryo-ma/github-profile-trophy)
+<p>
+  <img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=dgtlchika" alt="GitHub streak" />
+</p>
 
 <p>
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=dgtlchika&show_icons=true" alt="GitHub stats" />
