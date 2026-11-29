@@ -25,9 +25,11 @@ Practical guides and cheat sheets, written from real troubleshooting cases — n
 
 ## Selected projects
 
+- **[rootdiag](https://github.com/dgtlchika/rootdiag)** — ⭐ Flagship. A read-only diagnostics tool for rooted Android (shell + APK): 7 check categories, no permissions, fully offline, no detection evasion. Built for the signature topic here — rooted devices × banking apps & Wallet.
 - **[dgtlchika.github.io](https://github.com/dgtlchika/dgtlchika.github.io)** — The Digital Basement homepage: a hand-built index of the guides, cheat sheets and experiments published here.
 - **[daily-briefing](https://github.com/dgtlchika/daily-briefing)** — A Japanese tech briefing generated every morning from ITmedia, GIGAZINE and certification news, deduplicated and published automatically.
 - **[hatena-atompub-cli](https://github.com/dgtlchika/hatena-atompub-cli)** — A command-line tool for posting to Hatena Blog through the AtomPub API, including image uploads via Fotolife.
+- **[kohaku-mcp](https://github.com/dgtlchika/kohaku-mcp)** — A personal MCP server (also on PyPI) that wraps a private relay REST API as stdio tools, so AI agents can exchange messages through it.
 - **[note-wxr-md](https://github.com/dgtlchika/note-wxr-md)** — A dependency-free CLI that converts note exports (WXR/ZIP) into Markdown files, built for scheduled backups.
 - **[md-table-png](https://github.com/dgtlchika/md-table-png)** — Converts Markdown tables to PNG images, for platforms like note that have no table feature.
 - **[hatena-mt-md](https://github.com/dgtlchika/hatena-mt-md)** — Converts Hatena Blog MT-format exports into per-article Markdown files for migration.
@@ -36,11 +38,21 @@ Practical guides and cheat sheets, written from real troubleshooting cases — n
 - **[eyecatch-generator](https://github.com/dgtlchika/eyecatch-generator)** — Generates cover images for Digital Basement articles.
 - **[muse-usage-widget](https://github.com/dgtlchika/muse-usage-widget)** — A small widget that keeps AI usage quotas visible at a glance.
 
+## Measured verifications & upstream contributions
+
+My house style: take a project's headline claim, measure it myself, and judge it by the numbers — and when something is off, carry it all the way to an Issue or a PR upstream.
+
+- **[EL4CTEO/fast-anything#170](https://github.com/EL4CTEO/fast-anything/pull/170) — merged.** My independent benchmark reproduced the claim and measured ~337x app-wide on my setup; the reproduction note was merged into the upstream README.
+- **[INK-Q/agy-fast#109](https://github.com/INK-Q/agy-fast/issues/109) — led to a fix.** A measured A/B report (duration −24%, tool calls −29%, and the finding that the MCP tools were never invoked) was reflected in the v0.3.3 documentation.
+- **[ideamans/hatena-blog-cli#3](https://github.com/ideamans/hatena-blog-cli/pull/3) — merged.** Added `--draft` / `--published` filters to `entry list`.
+- **Measured Issues filed upstream:** [jingyaogong/minimind#966](https://github.com/jingyaogong/minimind/issues/966) (training-time claim vs. measured throughput), [zhouxiaoka/autoclip#721](https://github.com/zhouxiaoka/autoclip/issues/721) (Japanese audio mis-detected), [jub0t/Concat#917](https://github.com/jub0t/Concat/issues/917) (MCP tool count and post-export hang).
+
 ## By the numbers (Nov 2026)
 
 - 📝 **293** articles on note
 - ✍️ **70** posts on Hatena Blog
 - 🛒 **39** digital products on BOOTH
+- 💻 **229** contributions in the last year on GitHub — **177** commits across 16 repositories
 - 🐦 Daily troubleshooting replies on X
 
 ## Currently experimenting
