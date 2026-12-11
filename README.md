@@ -66,12 +66,12 @@ My house style: take a project's headline claim, measure it myself, and judge it
 ## GitHub stats & streak
 
 <p>
-  <img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=dgtlchika" alt="GitHub streak" />
+  <img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=dgtlchika&background=fcf6ed&stroke=e6d2a4&ring=cba947&fire=8a6d00&currStreakNum=2b1908&currStreakLabel=8a6d00&sideNums=2b1908&sideLabels=8a6d00&dates=bba370" alt="GitHub streak" />
 </p>
 
 <p>
-  <img height="170" src="https://github-readme-stats-neon.vercel.app/api?username=dgtlchika&show_icons=true" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats-neon.vercel.app/api/top-langs/?username=dgtlchika&layout=compact" alt="Top languages" />
+  <img height="170" src="https://github-readme-stats-neon.vercel.app/api?username=dgtlchika&show_icons=true&bg_color=fcf6ed&title_color=8a6d00&text_color=2b1908&icon_color=bba370&border_color=e6d2a4" alt="GitHub stats" />
+  <img height="170" src="https://github-readme-stats-neon.vercel.app/api/top-langs/?username=dgtlchika&layout=compact&bg_color=fcf6ed&title_color=8a6d00&text_color=2b1908&border_color=e6d2a4" alt="Top languages" />
 </p>
 
 ## Currently experimenting
