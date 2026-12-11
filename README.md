@@ -4,33 +4,32 @@
 
 # Digital Basement
 
-**Fixing smartphone, PC & IT-cert problems.**
+**AI & security, measured.**
 
-Practical guides and cheat sheets, written from real troubleshooting cases — no fluff, just what actually worked.
+I take tools, claims and practitioner know-how, test them with my own numbers, and publish what survives — tools, guides, and the failures too.
 
 [![note](https://img.shields.io/badge/note-sumaho__lab-000000?style=flat-square&logo=note&logoColor=white)](https://note.com/sumaho_lab)
-[![Hatena Blog](https://img.shields.io/badge/Hatena_Blog-dgtlchika-00A4DE?style=flat-square&logo=hatenabookmark&logoColor=white)](https://dgtlchika.hatenablog.com/)
 [![BOOTH](https://img.shields.io/badge/BOOTH-digital--basement-FC4D50?style=flat-square)](https://digital-basement.booth.pm/)
 [![X](https://img.shields.io/badge/X-@dgtl__chika-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/dgtl_chika)
 [![Website](https://img.shields.io/badge/Website-dgtlchika.github.io-D4A017?style=flat-square&logo=githubpages&logoColor=white)](https://dgtlchika.github.io/)
 [![YouTube](https://img.shields.io/badge/YouTube-@dgtl__chika-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://youtube.com/@dgtl_chika)
 [![Bluesky](https://img.shields.io/badge/Bluesky-@dgtl--chika-0285FF?style=flat-square&logo=bluesky&logoColor=white)](https://bsky.app/profile/dgtl-chika.bsky.social)
-[![Threads](https://img.shields.io/badge/Threads-@dgtlchika-000000?style=flat-square&logo=threads&logoColor=white)](https://www.threads.net/@dgtlchika)
 [![Instagram](https://img.shields.io/badge/Instagram-@dgtlchika-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/dgtlchika)
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&pause=1200&color=8A6D00&center=false&lines=Guides+from+real+troubleshooting+cases;IT+cert+cheat+sheets+on+BOOTH+%26+note;Build-in-public+experiments+with+AI+agents" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&pause=1200&color=8A6D00&center=false&lines=Measured+verifications+of+AI+tools+%26+security+claims;Build-in-public+experiments+with+AI+agents;Guides+from+real+troubleshooting+cases" alt="Typing SVG" />
 
 
 ## What I do
 
+- **Measured verifications** — headline claims of AI tools, models and security topics, reproduced and judged by my own measurements; findings carried upstream as Issues and PRs.
+- **Build in public** — AI agent workflows and a pull-queue that lines up a phone, laptops and servers as one worker pool; failures included.
 - **Troubleshooting guides** — I answer real questions people post about broken Wi-Fi, dying batteries, full storage and failed updates, then turn the fixes into searchable guides.
-- **IT certification cheat sheets** — diagram-heavy study notes for FE / AP / NW / AWS / LPIC / CCNA / CCNP, etc., sold as PDFs on BOOTH and collected on note.
-- **Build in public** — I rent servers, wire up AI agents and publish the whole process, failures included.
 
 ## Selected projects
 
 - **[rootdiag](https://github.com/dgtlchika/rootdiag)** — ⭐ Flagship. A read-only diagnostics tool for rooted Android (shell + APK): 7 check categories, no permissions, fully offline, no detection evasion. Built for the signature topic here — rooted devices × banking apps & Wallet.
 - **[trace-leftover](https://github.com/dgtlchika/trace-leftover)** — Second pillar. A read-only scanner that finds API keys and tokens left behind in plaintext by AI coding agents (Codex / Claude Code session files and SQLite stores). Stdlib-only Python, no network, masked output.
+- **[human-eyes](https://github.com/dgtlchika/human-eyes)** — A skill that turns practitioner know-how into testable hypotheses. Case study: 5 pieces of boat-racing folklore measured over 99,269 races — 2 survived, and added nothing.
 - **[netdiag](https://github.com/dgtlchika/netdiag)** — Diagnostics series. Staged network checks (link/IP → gateway → DNS → HTTPS) with plain-language findings; unmeasurable stages are reported as unconfirmed, never guessed.
 - **[battdiag](https://github.com/dgtlchika/battdiag)** — Diagnostics series. Android battery diagnostics from `adb shell dumpsys battery`: level, health, temperature and voltage, with safety-first findings.
 - **[storagediag](https://github.com/dgtlchika/storagediag)** — Diagnostics series. A read-only storage survey: the largest directories/files and known cache locations. It never deletes anything.
@@ -83,9 +82,10 @@ My house style: take a project's headline claim, measure it myself, and judge it
 
 ## Topics
 
+- AI tools & agents — measured verifications, workflows, failure notes
+- Security practice — account protection, authentication, measured claim checks
 - Smartphone & PC troubleshooting — Wi-Fi, battery, storage, failed updates
-- IT certification study guides — FE / AP / NW / AWS / LPIC / CCNA / CCNP, etc.
-- Hands-on experiments — rooted Android × banking apps & Wallet, self-hosting, AI agents
+- Hands-on experiments — rooted Android × banking apps & Wallet, self-hosting
 
 ## Toolbox
 
