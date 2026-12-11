@@ -35,7 +35,7 @@ I take tools, claims and practitioner know-how, test them with my own numbers, a
 - **[storagediag](https://github.com/dgtlchika/storagediag)** — Diagnostics series. A read-only storage survey: the largest directories/files and known cache locations. It never deletes anything.
 - 🧰 **Diagnostics series official site: [tools.dgtl-base.com](https://tools.dgtl-base.com)** — all five diag tools (rootdiag, trace-leftover, netdiag, battdiag, storagediag) on one page.
 - **[dgtlchika.github.io](https://github.com/dgtlchika/dgtlchika.github.io)** — The Digital Basement homepage: a hand-built index of the guides, cheat sheets and experiments published here.
-- **[daily-briefing](https://github.com/dgtlchika/daily-briefing)** — A Japanese tech briefing generated every morning from ITmedia, GIGAZINE and certification news, deduplicated and published automatically.
+- **[daily-briefing](https://github.com/dgtlchika/daily-briefing)** — A Japanese tech briefing generated every morning from ITmedia and GIGAZINE, deduplicated and published automatically.
 - **[hatena-atompub-cli](https://github.com/dgtlchika/hatena-atompub-cli)** — A command-line tool for posting to Hatena Blog through the AtomPub API, including image uploads via Fotolife.
 - **[kohaku-mcp](https://github.com/dgtlchika/kohaku-mcp)** — A personal MCP server (also on PyPI) that wraps a private relay REST API as stdio tools, so AI agents can exchange messages through it.
 - **[note-wxr-md](https://github.com/dgtlchika/note-wxr-md)** — A dependency-free CLI that converts note exports (WXR/ZIP) into Markdown files, built for scheduled backups.
@@ -55,12 +55,12 @@ My house style: take a project's headline claim, measure it myself, and judge it
 - **[ideamans/hatena-blog-cli#3](https://github.com/ideamans/hatena-blog-cli/pull/3) — merged.** Added `--draft` / `--published` filters to `entry list`.
 - **Measured Issues filed upstream:** [jingyaogong/minimind#966](https://github.com/jingyaogong/minimind/issues/966) (training-time claim vs. measured throughput), [zhouxiaoka/autoclip#721](https://github.com/zhouxiaoka/autoclip/issues/721) (Japanese audio mis-detected), [jub0t/Concat#917](https://github.com/jub0t/Concat/issues/917) (MCP tool count and post-export hang).
 
-## By the numbers (Nov 2026)
+## By the numbers (Dec 2026)
 
-- 📝 **293** articles on note
-- ✍️ **70** posts on Hatena Blog
-- 🛒 **39** digital products on BOOTH
-- 💻 **229** contributions in the last year on GitHub — **177** commits across 16 repositories
+- 📝 **346** articles on note
+- ✍️ **70** posts on Hatena Blog (archive — the blog is currently offline)
+- 🛒 **155** digital products on BOOTH
+- 💻 **858** contributions in the last year on GitHub — **592** commits across 30 repositories
 - 🐦 Daily troubleshooting replies on X
 
 ## GitHub stats & streak
@@ -70,13 +70,14 @@ My house style: take a project's headline claim, measure it myself, and judge it
 </p>
 
 <p>
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=dgtlchika&show_icons=true" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dgtlchika&layout=compact" alt="Top languages" />
+  <img height="170" src="https://github-readme-stats-neon.vercel.app/api?username=dgtlchika&show_icons=true" alt="GitHub stats" />
+  <img height="170" src="https://github-readme-stats-neon.vercel.app/api/top-langs/?username=dgtlchika&layout=compact" alt="Top languages" />
 </p>
 
 ## Currently experimenting
 
-- A small VPS (Ubuntu + Docker) as a workspace my AI partner can SSH into directly
+- A pull-queue worker pool — a phone, laptops and servers lined up as one team of AI workers, running around the clock
+- tsunagu — a pull-queue system that lets scattered AI workers share one queue (in development, not public yet)
 - AI agent workflows — Muse with Claude Code & Codex as the hands
 - A home-screen widget that tracks AI usage quotas
 
