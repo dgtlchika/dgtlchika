@@ -7,7 +7,7 @@
 **AI & security, measured. — AIとセキュリティを、実測で。**
 
 ツールやサービスの「すごい」という主張を、そのまま信じません。
-自分の環境で実際に動かして、数字で測って、合っていたものも外れていたものも公開する。
+自分の環境で実際に動かして、数字で測って、正しかったものも、そうでなかったものも公開します。
 それがデジタル地下室のやり方です。
 
 [![X](https://img.shields.io/badge/X-@dgtl__chika-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/dgtl_chika)
@@ -35,7 +35,7 @@
 
 - **[rootdiag](https://github.com/dgtlchika/rootdiag)** — ⭐ 旗艦。root化 Android の読み取り専用診断ツール（シェル＋APK）。7カテゴリのチェック、権限なし・完全オフライン・検出回避なし。看板テーマ「root化端末 × 銀行アプリ・Wallet」の実測から生まれた。
 - **[trace-leftover](https://github.com/dgtlchika/trace-leftover)** — 第2の柱。AIコーディングエージェント（Codex / Claude Code）のセッションファイルや SQLite ストアに、平文で残ったAPIキーやトークンがないかを探す読み取り専用スキャナ。標準ライブラリのみ・ネットワークなし・出力はマスク済み。
-- **[human-eyes](https://github.com/dgtlchika/human-eyes)** — 実践者の勘所を「測れる仮説」に変えるスキル。題材：競艇の現場の言い伝え5件を99,269レースで実測したら、残ったのは2件で、しかも上乗せ効果はなかった。
+- **[human-eyes](https://github.com/dgtlchika/human-eyes)** — 実践者の勘所を「測れる仮説」に変えるスキル。題材：競艇の現場の言い伝え5件を99,269レースで実測したところ、残ったのは2件で、しかも上乗せ効果はなかった。
 - **診断シリーズ** — [netdiag](https://github.com/dgtlchika/netdiag)（ネットワークの段階診断）／ [battdiag](https://github.com/dgtlchika/battdiag)（Androidバッテリー診断）／ [storagediag](https://github.com/dgtlchika/storagediag)（容量の読み取り専用棚卸し）。測れない段階は「未確認」と正直に返すのが共通仕様。
 - 🧰 **診断シリーズ公式サイト: [tools.dgtl-base.com](https://tools.dgtl-base.com)** — 5つの診断ツールを1ページに集約。
 - **[dgtlchika.github.io](https://github.com/dgtlchika/dgtlchika.github.io)** — デジタル地下室のホームページ。ガイドと実験の索引。
@@ -44,8 +44,8 @@
 
 測って終わりにせず、結果は本家へ届けるのが流儀です。
 
-- **[EL4CTEO/fast-anything#170](https://github.com/EL4CTEO/fast-anything/pull/170) — マージ済み。** 主張を独立にベンチマークで再現し、自分の環境で約337倍を実測。再現ノートが上流 README に取り込まれた。
-- **[INK-Q/agy-fast#109](https://github.com/INK-Q/agy-fast/issues/109) — 修正に反映。** 実測A/B報告（所要時間 −24%、ツール呼び出し −29%、MCPツールが実際には呼ばれていなかった発見）が v0.3.3 のドキュメントに反映された。
+- **[EL4CTEO/fast-anything#170](https://github.com/EL4CTEO/fast-anything/pull/170) — マージ済み。** 主張をベンチマークで再現し、自分の環境でも約337倍を実測。再現ノートが上流 README に取り込まれた。
+- **[INK-Q/agy-fast#109](https://github.com/INK-Q/agy-fast/issues/109) — 修正に反映。** 実測A/B報告（所要時間 −24%、ツール呼び出し −29%、MCPツールが実際には呼ばれていなかったという発見）が v0.3.3 のドキュメントに反映された。
 - **[ideamans/hatena-blog-cli#3](https://github.com/ideamans/hatena-blog-cli/pull/3) — マージ済み。** `entry list` に `--draft` / `--published` フィルタを追加。
 - **実測Issueの提出:** [jingyaogong/minimind#966](https://github.com/jingyaogong/minimind/issues/966)（学習時間の主張と実測スループット）、[zhouxiaoka/autoclip#721](https://github.com/zhouxiaoka/autoclip/issues/721)（日本語音声の誤判定）、[jub0t/Concat#917](https://github.com/jub0t/Concat/issues/917)（MCPツール数と書き出し後のハング）。
 
@@ -63,7 +63,7 @@
 ## 発信先
 
 - **Qiita** — 技術記事と週次まとめ: https://qiita.com/dgtl_chika
-- **X** — 速報・実測の速報値・交流: https://x.com/dgtl_chika
+- **X** — 速報、実測の速報値、交流: https://x.com/dgtl_chika
 - **BOOTH** — 認証・パスキー系の実務ガイド: https://digital-basement.booth.pm/
 - **note** — 読み物とアーカイブ: https://note.com/sumaho_lab
 - **Bluesky** — 本垢。検証結果の全件掲載: https://bsky.app/profile/dgtl-chika.bsky.social
@@ -85,4 +85,4 @@
 
 ---
 
-*デジタル地下室は、人間のトラブルシューターとAIパートナー「こはく」で運営しています。地下室は小さいですが、ドアは開いています。*
+*デジタル地下室は人間のトラブルシューターとAIパートナー「こはく」で運営しています。地下室は小さいですが、ドアは開いています。*
