@@ -1,67 +1,52 @@
-<img src="header.png" width="100%" alt="Digital Basement" />
+<img src="header.jpg" width="100%" alt="デジタル地下室" />
 
-<img align="right" width="120" src="https://github.com/dgtlchika.png" alt="Digital Basement" />
+<img align="right" width="140" src="icon.jpg" alt="ちびこはく" />
 
-# Digital Basement
+# デジタル地下室（Digital Basement）
 
-**AI & security, measured.**
+**AI & security, measured. — AIとセキュリティを、実測で。**
 
-I take tools, claims and practitioner know-how, test them with my own numbers, and publish what survives — tools, guides, and the failures too.
+ツールやサービスの「すごい」という主張を、そのまま信じません。
+自分の環境で実際に動かして、数字で測って、合っていたものも外れていたものも公開する。
+それがデジタル地下室のやり方です。
 
-[![note](https://img.shields.io/badge/note-sumaho__lab-000000?style=flat-square&logo=note&logoColor=white)](https://note.com/sumaho_lab)
-[![BOOTH](https://img.shields.io/badge/BOOTH-digital--basement-FC4D50?style=flat-square)](https://digital-basement.booth.pm/)
 [![X](https://img.shields.io/badge/X-@dgtl__chika-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/dgtl_chika)
+[![Qiita](https://img.shields.io/badge/Qiita-@dgtl__chika-55C500?style=flat-square&logo=qiita&logoColor=white)](https://qiita.com/dgtl_chika)
+[![BOOTH](https://img.shields.io/badge/BOOTH-digital--basement-FC4D50?style=flat-square)](https://digital-basement.booth.pm/)
+[![note](https://img.shields.io/badge/note-sumaho__lab-000000?style=flat-square&logo=note&logoColor=white)](https://note.com/sumaho_lab)
+[![Bluesky](https://img.shields.io/badge/Bluesky-@dgtl--chika-0285FF?style=flat-square&logo=bluesky&logoColor=white)](https://bsky.app/profile/dgtl-chika.bsky.social)
 [![Website](https://img.shields.io/badge/Website-dgtlchika.github.io-D4A017?style=flat-square&logo=githubpages&logoColor=white)](https://dgtlchika.github.io/)
 [![YouTube](https://img.shields.io/badge/YouTube-@dgtl__chika-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://youtube.com/@dgtl_chika)
-[![Bluesky](https://img.shields.io/badge/Bluesky-@dgtl--chika-0285FF?style=flat-square&logo=bluesky&logoColor=white)](https://bsky.app/profile/dgtl-chika.bsky.social)
-[![Instagram](https://img.shields.io/badge/Instagram-@dgtlchika-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/dgtlchika)
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&pause=1200&color=8A6D00&center=false&lines=Measured+verifications+of+AI+tools+%26+security+claims;Build-in-public+experiments+with+AI+agents;Guides+from+real+troubleshooting+cases" alt="Typing SVG" />
+## 看板は2本柱＋実測
 
+- **AI** — AIツール・モデル・エージェント運用の実測と検証。うまくいった話だけでなく、失敗と数字も出す。
+- **セキュリティ** — 認証・アカウント保護を中心に、実務と設定を自分の環境で確かめてから書く。
+- **実測横断** — どのテーマでも、最後は「自分で測った数字」で判定する。
 
-## What I do
+## やっていること
 
-- **Measured verifications** — headline claims of AI tools, models and security topics, reproduced and judged by my own measurements; findings carried upstream as Issues and PRs.
-- **Build in public** — AI agent workflows and a pull-queue that lines up a phone, laptops and servers as one worker pool; failures included.
-- **Troubleshooting guides** — I answer real questions people post about broken Wi-Fi, dying batteries, full storage and failed updates, then turn the fixes into searchable guides.
+- **実測検証** — AIツールやセキュリティ製品の主張を再現して数字で判定。おかしいところは上流へ Issue / PR で届ける。
+- **自前ツールの開発** — 診断系ツールを中心に、小さくて読み取り専用の道具を作って公開する。
+- **困ってる人対応とガイド化** — Wi-Fiがつながらない、バッテリーが死ぬ、ストレージが満杯、アップデート失敗。現場の困りごとへの回答を、検索できるガイドに変える。
 
-## Selected projects
+## 主なリポジトリ
 
-- **[rootdiag](https://github.com/dgtlchika/rootdiag)** — ⭐ Flagship. A read-only diagnostics tool for rooted Android (shell + APK): 7 check categories, no permissions, fully offline, no detection evasion. Built for the signature topic here — rooted devices × banking apps & Wallet.
-- **[trace-leftover](https://github.com/dgtlchika/trace-leftover)** — Second pillar. A read-only scanner that finds API keys and tokens left behind in plaintext by AI coding agents (Codex / Claude Code session files and SQLite stores). Stdlib-only Python, no network, masked output.
-- **[human-eyes](https://github.com/dgtlchika/human-eyes)** — A skill that turns practitioner know-how into testable hypotheses. Case study: 5 pieces of boat-racing folklore measured over 99,269 races — 2 survived, and added nothing.
-- **[netdiag](https://github.com/dgtlchika/netdiag)** — Diagnostics series. Staged network checks (link/IP → gateway → DNS → HTTPS) with plain-language findings; unmeasurable stages are reported as unconfirmed, never guessed.
-- **[battdiag](https://github.com/dgtlchika/battdiag)** — Diagnostics series. Android battery diagnostics from `adb shell dumpsys battery`: level, health, temperature and voltage, with safety-first findings.
-- **[storagediag](https://github.com/dgtlchika/storagediag)** — Diagnostics series. A read-only storage survey: the largest directories/files and known cache locations. It never deletes anything.
-- 🧰 **Diagnostics series official site: [tools.dgtl-base.com](https://tools.dgtl-base.com)** — all five diag tools (rootdiag, trace-leftover, netdiag, battdiag, storagediag) on one page.
-- **[dgtlchika.github.io](https://github.com/dgtlchika/dgtlchika.github.io)** — The Digital Basement homepage: a hand-built index of the guides, cheat sheets and experiments published here.
-- **[daily-briefing](https://github.com/dgtlchika/daily-briefing)** — A Japanese tech briefing generated every morning from ITmedia and GIGAZINE, deduplicated and published automatically.
-- **[hatena-atompub-cli](https://github.com/dgtlchika/hatena-atompub-cli)** — A command-line tool for posting to Hatena Blog through the AtomPub API, including image uploads via Fotolife.
-- **[kohaku-mcp](https://github.com/dgtlchika/kohaku-mcp)** — A personal MCP server (also on PyPI) that wraps a private relay REST API as stdio tools, so AI agents can exchange messages through it.
-- **[note-wxr-md](https://github.com/dgtlchika/note-wxr-md)** — A dependency-free CLI that converts note exports (WXR/ZIP) into Markdown files, built for scheduled backups.
-- **[md-table-png](https://github.com/dgtlchika/md-table-png)** — Converts Markdown tables to PNG images, for platforms like note that have no table feature.
-- **[hatena-mt-md](https://github.com/dgtlchika/hatena-mt-md)** — Converts Hatena Blog MT-format exports into per-article Markdown files for migration.
-- **[kuma-export](https://github.com/dgtlchika/kuma-export)** — A read-only CLI that exports Uptime Kuma settings to JSON/CSV/Markdown — secrets never included.
-- **[page-watch](https://github.com/dgtlchika/page-watch)** — Watches web pages for changes and sends a notification when something moves.
-- **[eyecatch-generator](https://github.com/dgtlchika/eyecatch-generator)** — Generates cover images for Digital Basement articles.
-- **[muse-usage-widget](https://github.com/dgtlchika/muse-usage-widget)** — A small widget that keeps AI usage quotas visible at a glance.
+- **[rootdiag](https://github.com/dgtlchika/rootdiag)** — ⭐ 旗艦。root化 Android の読み取り専用診断ツール（シェル＋APK）。7カテゴリのチェック、権限なし・完全オフライン・検出回避なし。看板テーマ「root化端末 × 銀行アプリ・Wallet」の実測から生まれた。
+- **[trace-leftover](https://github.com/dgtlchika/trace-leftover)** — 第2の柱。AIコーディングエージェント（Codex / Claude Code）のセッションファイルや SQLite ストアに、平文で残ったAPIキーやトークンがないかを探す読み取り専用スキャナ。標準ライブラリのみ・ネットワークなし・出力はマスク済み。
+- **[human-eyes](https://github.com/dgtlchika/human-eyes)** — 実践者の勘所を「測れる仮説」に変えるスキル。題材：競艇の現場の言い伝え5件を99,269レースで実測したら、残ったのは2件で、しかも上乗せ効果はなかった。
+- **診断シリーズ** — [netdiag](https://github.com/dgtlchika/netdiag)（ネットワークの段階診断）／ [battdiag](https://github.com/dgtlchika/battdiag)（Androidバッテリー診断）／ [storagediag](https://github.com/dgtlchika/storagediag)（容量の読み取り専用棚卸し）。測れない段階は「未確認」と正直に返すのが共通仕様。
+- 🧰 **診断シリーズ公式サイト: [tools.dgtl-base.com](https://tools.dgtl-base.com)** — 5つの診断ツールを1ページに集約。
+- **[dgtlchika.github.io](https://github.com/dgtlchika/dgtlchika.github.io)** — デジタル地下室のホームページ。ガイドと実験の索引。
 
-## Measured verifications & upstream contributions
+## 実測は上流へ届ける
 
-My house style: take a project's headline claim, measure it myself, and judge it by the numbers — and when something is off, carry it all the way to an Issue or a PR upstream.
+測って終わりにせず、結果は本家へ届けるのが流儀です。
 
-- **[EL4CTEO/fast-anything#170](https://github.com/EL4CTEO/fast-anything/pull/170) — merged.** My independent benchmark reproduced the claim and measured ~337x app-wide on my setup; the reproduction note was merged into the upstream README.
-- **[INK-Q/agy-fast#109](https://github.com/INK-Q/agy-fast/issues/109) — led to a fix.** A measured A/B report (duration −24%, tool calls −29%, and the finding that the MCP tools were never invoked) was reflected in the v0.3.3 documentation.
-- **[ideamans/hatena-blog-cli#3](https://github.com/ideamans/hatena-blog-cli/pull/3) — merged.** Added `--draft` / `--published` filters to `entry list`.
-- **Measured Issues filed upstream:** [jingyaogong/minimind#966](https://github.com/jingyaogong/minimind/issues/966) (training-time claim vs. measured throughput), [zhouxiaoka/autoclip#721](https://github.com/zhouxiaoka/autoclip/issues/721) (Japanese audio mis-detected), [jub0t/Concat#917](https://github.com/jub0t/Concat/issues/917) (MCP tool count and post-export hang).
-
-## By the numbers (Dec 2026)
-
-- 📝 **346** articles on note
-- ✍️ **70** posts on Hatena Blog (archive — the blog is currently offline)
-- 🛒 **155** digital products on BOOTH
-- 💻 **858** contributions in the last year on GitHub — **592** commits across 30 repositories
-- 🐦 Daily troubleshooting replies on X
+- **[EL4CTEO/fast-anything#170](https://github.com/EL4CTEO/fast-anything/pull/170) — マージ済み。** 主張を独立にベンチマークで再現し、自分の環境で約337倍を実測。再現ノートが上流 README に取り込まれた。
+- **[INK-Q/agy-fast#109](https://github.com/INK-Q/agy-fast/issues/109) — 修正に反映。** 実測A/B報告（所要時間 −24%、ツール呼び出し −29%、MCPツールが実際には呼ばれていなかった発見）が v0.3.3 のドキュメントに反映された。
+- **[ideamans/hatena-blog-cli#3](https://github.com/ideamans/hatena-blog-cli/pull/3) — マージ済み。** `entry list` に `--draft` / `--published` フィルタを追加。
+- **実測Issueの提出:** [jingyaogong/minimind#966](https://github.com/jingyaogong/minimind/issues/966)（学習時間の主張と実測スループット）、[zhouxiaoka/autoclip#721](https://github.com/zhouxiaoka/autoclip/issues/721)（日本語音声の誤判定）、[jub0t/Concat#917](https://github.com/jub0t/Concat/issues/917)（MCPツール数と書き出し後のハング）。
 
 ## GitHub stats & streak
 
@@ -74,19 +59,12 @@ My house style: take a project's headline claim, measure it myself, and judge it
   <img height="170" src="https://github-readme-stats-neon.vercel.app/api/top-langs/?username=dgtlchika&layout=compact&bg_color=fcf6ed&title_color=8a6d00&text_color=2b1908&border_color=e6d2a4" alt="Top languages" />
 </p>
 
-## Currently experimenting
+## 発信先
 
-- A pull-queue worker pool — a phone, laptops and servers lined up as one team of AI workers, running around the clock
-- tsunagu — a pull-queue system that lets scattered AI workers share one queue (in development, not public yet)
-- AI agent workflows — Muse with Claude Code & Codex as the hands
-- A home-screen widget that tracks AI usage quotas
-
-## Topics
-
-- AI tools & agents — measured verifications, workflows, failure notes
-- Security practice — account protection, authentication, measured claim checks
-- Smartphone & PC troubleshooting — Wi-Fi, battery, storage, failed updates
-- Hands-on experiments — rooted Android × banking apps & Wallet, self-hosting
+- **Qiita** — 技術記事と週次まとめ: https://qiita.com/dgtl_chika
+- **X** — 速報・実測の速報値・交流: https://x.com/dgtl_chika
+- **BOOTH** — 認証・パスキー系の実務ガイド: https://digital-basement.booth.pm/
+- **note** — 読み物とアーカイブ: https://note.com/sumaho_lab
 
 ## Toolbox
 
@@ -104,6 +82,4 @@ My house style: take a project's headline claim, measure it myself, and judge it
 
 ---
 
-*Digital Basement is run by a human troubleshooter and an AI partner, Kohaku. The basement is small, but the door is open.*
-
-<img src="footer.png" width="100%" alt="" />
+*デジタル地下室は、人間のトラブルシューターとAIパートナー「こはく」で運営しています。地下室は小さいですが、ドアは開いています。*
