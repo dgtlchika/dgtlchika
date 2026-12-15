@@ -15,6 +15,7 @@
 [![BOOTH](https://img.shields.io/badge/BOOTH-digital--basement-FC4D50?style=flat-square)](https://digital-basement.booth.pm/)
 [![note](https://img.shields.io/badge/note-sumaho__lab-000000?style=flat-square&logo=note&logoColor=white)](https://note.com/sumaho_lab)
 [![Bluesky](https://img.shields.io/badge/Bluesky-@dgtl--chika-0285FF?style=flat-square&logo=bluesky&logoColor=white)](https://bsky.app/profile/dgtl-chika.bsky.social)
+[![Bluesky（競艇専用）](https://img.shields.io/badge/Bluesky_%E7%AB%B6%E8%89%87-@dgtl--kyotei-0285FF?style=flat-square&logo=bluesky&logoColor=white)](https://bsky.app/profile/dgtl-kyotei.bsky.social)
 [![Website](https://img.shields.io/badge/Website-dgtlchika.github.io-D4A017?style=flat-square&logo=githubpages&logoColor=white)](https://dgtlchika.github.io/)
 [![YouTube](https://img.shields.io/badge/YouTube-@dgtl__chika-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://youtube.com/@dgtl_chika)
 
@@ -65,6 +66,8 @@
 - **X** — 速報・実測の速報値・交流: https://x.com/dgtl_chika
 - **BOOTH** — 認証・パスキー系の実務ガイド: https://digital-basement.booth.pm/
 - **note** — 読み物とアーカイブ: https://note.com/sumaho_lab
+- **Bluesky** — 本垢。検証結果の全件掲載: https://bsky.app/profile/dgtl-chika.bsky.social
+- **Bluesky（競艇専用）** — 競艇の予想・実績: https://bsky.app/profile/dgtl-kyotei.bsky.social
 
 ## Toolbox
 
